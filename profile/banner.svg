@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="300" rx="16" fill="#0f172a"/>
+  <g stroke="#38bdf8" stroke-width="2" fill="none" opacity="0.6">
+    <path d="M820 80 L920 150 L1040 90 M920 150 L880 235 M920 150 L1060 215 M1040 90 L1130 150 L1060 215"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="820" cy="80" r="10"/><circle cx="920" cy="150" r="18"/><circle cx="1040" cy="90" r="12"/>
+    <circle cx="880" cy="235" r="9"/><circle cx="1060" cy="215" r="13"/><circle cx="1130" cy="150" r="9"/>
+  </g>
+  <text x="70" y="140" font-size="64" font-weight="700" fill="#ffffff">fortiss IIoT</text>
+  <text x="70" y="195" font-size="28" fill="#cbd5e1">Industrial Internet of Things · Edge to Cloud</text>
+</svg>

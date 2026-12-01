@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="fortiss IIoT: Industrial Internet of Things, Edge to Cloud" width="100%">
+</p>
+
 # fortiss IIoT External
 
 Open collaboration space for research projects on Industrial Internet of Things (IIoT) topics developed at [fortiss](https://www.fortiss.org).
